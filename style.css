@@ -1,0 +1,69 @@
+body {
+    background-color: black;
+}
+
+model-viewer {
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:black;
+  color:white;
+  text-align:center;
+}
+
+h1 {
+  font-size:2em;
+  margin-bottom:20px;
+}
+
+button {
+  background:#ff4fd8;
+  border:none;
+  padding:15px 40px;
+  border-radius:40px;
+  font-size:1.3em;
+  color:white;
+  cursor:pointer;
+  box-shadow:0 0 20px #ff4fd8;
+  transition:0.3s;
+}
+
+button:hover {
+  transform:scale(1.1);
+  box-shadow:0 0 40px #ff4fd8;
+}
+
+
+/* LICENCIA OCULTA AL INICIO */
+#licencia {
+  display: none;
+  font-size: 10px;
+  color: #888;
+  margin-top: 5px;
+}
+
+#licencia a {
+  color: #888;
+  text-decoration: underline;
+}
+
+.cc-credit{
+    position: fixed;
+    bottom: 4px;
+    right: 6px;
+    font-size: 9px;
+    color: rgba(255,255,255,0.35); /* ahora sí se ve un poquito */
+    z-index: 9999;
+    pointer-events: none;
+    user-select: none;
+    font-family: Arial, sans-serif;
+}

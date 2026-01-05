@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guapa</title>
+    <link rel="stylesheet" href="style.css">
+     <div class="cc-credit">
+  "El Gato Gangnam Style" by arissya5 is licensed under 
+</div>
+</head>
+<body>
+
+<!-- TEXTO Y BOTÓN -->
+<div id="apartadoTexto">
+  <h1>¿Querés que te baile, guapa? 💃🐱</h1>
+  <button onclick="mostrarGato()">SI 💖</button>
+</div>
+
+<!-- TU MODEL-VIEWER (inicialmente oculto) -->
+<model-viewer
+    id="gato"
+    src="el_gato_gangnam_style/scene.gltf"
+    animation-name
+    autoplay
+    camera-controls 
+    auto-rotate
+    style="display:none; width:320px; height:320px;">
+</model-viewer>
+
+
+ 
+<!-- Import the component -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+<script>
+function mostrarGato() {
+  // Ocultar el texto
+  document.getElementById('apartadoTexto').style.display = 'none';
+
+  // Mostrar el modelo
+  const mv = document.getElementById('gato');
+  mv.style.display = 'block';
+
+  // Forzar animación (primera disponible)
+  mv.animationName = "";
+  mv.play();
+}
+</script>
+
+</body>
+</html>
